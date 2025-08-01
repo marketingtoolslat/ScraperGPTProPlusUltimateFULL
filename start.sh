@@ -1,3 +1,2 @@
 #!/bin/bash
-pip install -r requirements.txt
-python3 dashboard_full.py
+python3 dashboard_full_fixed.py
